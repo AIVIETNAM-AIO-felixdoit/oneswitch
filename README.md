@@ -5,14 +5,15 @@
 **A task planner that students with very limited movement can run with one switch: a key, a tap, a sound, or a long blink.**
 
 [![Live demo](https://img.shields.io/badge/demo-live-0d6b62)](https://aivietnam-aio-felixdoit.github.io/oneswitch/)
-[![Video](https://img.shields.io/badge/video-YouTube-c4302b)](https://youtu.be/VIDEO_ID)
+[![Video](https://img.shields.io/badge/video-YouTube-c4302b)](https://youtu.be/E2Ed7v03uCc)
 [![Plain JavaScript](https://img.shields.io/badge/plain-JavaScript-f7df1e)](app/js)
 [![Taskforge](https://img.shields.io/badge/Devpost-Taskforge-003e54)](https://taskforge.devpost.com/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-1d1b16)](LICENSE)
 
 - **[Live demo](https://aivietnam-aio-felixdoit.github.io/oneswitch/)**: runs in the browser, no install, no account. Add `?demo` to start with example tasks.
-- **[Demo video](https://youtu.be/VIDEO_ID)**: 2 min 20 s, the real app driven by one switch
+- **[Demo video](https://youtu.be/E2Ed7v03uCc)**: 2 min 20 s, the real app driven by one switch
 - **[Press-count benchmark](app/js/sim.js)**: the model behind the "8.6× less waiting" number
+- **[Devpost submission](https://devpost.com/software/h-38o9rh)**: project story and gallery
 - Built during **[Taskforge](https://taskforge.devpost.com/)** (Devpost, December 2026)
 
 ## The problem
