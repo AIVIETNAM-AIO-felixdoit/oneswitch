@@ -11,7 +11,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-1d1b16)](LICENSE)
 
 - **[Live demo](https://aivietnam-aio-felixdoit.github.io/oneswitch/)**: runs in the browser, no install, no account. Add `?demo` to start with example tasks.
-- **[Demo video](https://youtu.be/VIDEO_ID)**: 2.5 minutes, the real app driven by one switch
+- **[Demo video](https://youtu.be/VIDEO_ID)**: 2 min 20 s, the real app driven by one switch
 - **[Press-count benchmark](app/js/sim.js)**: the model behind the "8.6× less waiting" number
 - Built during **[Taskforge](https://taskforge.devpost.com/)** (Devpost, December 2026)
 
