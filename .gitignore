@@ -1,0 +1,7 @@
+node_modules/
+tools/
+video/
+submission/
+*.png
+tests/e2e/*.wav
+HACKATHON.md

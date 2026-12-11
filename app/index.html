@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-theme="paper" data-size="large">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OneSwitch: a planner you run with one button</title>
+    <meta name="description" content="A task planner you can run with one switch: a key, a tap, a sound or a long blink. Built for students with limited movement." />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/app.css" />
+  </head>
+  <body data-screen="home">
+    <a class="skip" href="#list">Skip to options</a>
+    <header class="top">
+      <div class="brand"><span class="logo" aria-hidden="true"></span>OneSwitch</div>
+      <div class="chips">
+        <span class="chip" title="Your switch"><span class="dot" id="pressflash"></span><span id="inputchip">Switch / tap</span></span>
+        <span class="chip" title="Total presses"><b id="presscount">0</b> presses</span>
+      </div>
+    </header>
+
+    <main class="stage">
+      <section id="context" class="context" aria-live="polite"></section>
+      <div id="banner" class="banner" hidden></div>
+      <ol id="list" class="list" aria-label="Options. The highlighted one is selected when you press."></ol>
+      <div id="kb" class="kb" hidden aria-label="Scanning keyboard"></div>
+    </main>
+
+    <footer class="foot">
+      <p id="hint">Press Space, any switch, or tap an empty part of the screen. Number keys pick directly.</p>
+    </footer>
+
+    <div id="meter" class="meter" hidden data-no-switch>
+      <video id="cam" playsinline muted></video>
+      <div class="mbar"><i class="lvl"></i><i class="thr"></i></div>
+      <div class="mcharge"><i></i></div>
+      <span id="meterlabel"></span>
+    </div>
+    <div id="toast" class="toast" role="status"></div>
+    <div id="live" class="sr-only" aria-live="assertive"></div>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
